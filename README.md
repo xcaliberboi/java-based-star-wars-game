@@ -2,6 +2,22 @@
 
 A 16-bit Star Wars-themed 2D/3D-perspective arcade space shooter built in Java (Swing / Java2D) as a college Java mini-project.
 
+## Screenshots
+
+### Rebel Hangar (Ship Selection)
+![Rebel Hangar Ship Selection](images/startscreen.png?raw=true "Rebel Hangar Ship Selection")
+
+### Sector 1: Tatooine Orbit (Millennium Falcon)
+![Sector 1 Gameplay](images/game.png?raw=true "Sector 1 Gameplay")
+
+### Sector 6: Death Star Boss Battle (X-Wing)
+![Death Star Boss Battle](images/deathstar-boss.png?raw=true "Death Star Boss Battle")
+
+### Pause & Game Over Screens
+| Pause Menu | Game Over |
+| :---: | :---: |
+| ![Pause Menu](images/pausmenu.png?raw=true "Pause Menu") | ![Game Over](images/gameover.png?raw=true "Game Over") |
+
 ## Features
 - **3 Playable Rebel Starships** (selectable in the Hangar):
   - **Millennium Falcon**: Balanced freighter with *Deflector Pulse* (clears enemy lasers + brief shield)
