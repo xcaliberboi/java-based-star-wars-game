@@ -6,7 +6,6 @@ import menus.LevelCompletedMenu;
 import menus.PausMenu;
 import menus.StartMenu;
 import staticManagers.PixelArtSprites;
-import staticManagers.SpriteManager;
 import java.awt.Dimension;
 import java.awt.Toolkit;
 import java.awt.Window;
@@ -43,7 +42,6 @@ public class SpaceAdventure extends JFrame {
         pack();
         setResizable(false);
 
-        SpriteManager.loadImages();
         SpaceAdventure.centerWindow(this);
 
         game           = new Game(this, selectedShip);

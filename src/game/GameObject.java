@@ -1,6 +1,5 @@
 package game;
 
-import staticManagers.SpriteManager;
 import java.awt.Graphics;
 import java.awt.Point;
 import java.awt.Rectangle;
@@ -26,7 +25,7 @@ public abstract class GameObject {
 
     public GameObject(Point position, String spriteName, int speed, int life, int width, int height) {
         this.position = position;
-        this.spriteImage = SpriteManager.getImage(spriteName);
+        this.spriteImage = null;
         this.speed = speed;
         this.life = life;
         this.width = width;

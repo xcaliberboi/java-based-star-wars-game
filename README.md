@@ -41,6 +41,5 @@ From the project root (`space-adventure-main`):
 ```powershell
 $files = Get-ChildItem -Recurse -Filter *.java src | ForEach-Object { $_.FullName }
 javac -d bin $files
-Copy-Item -Path src/sprites -Destination bin/ -Recurse -Force
 java -cp bin game.SpaceAdventure
 ```
